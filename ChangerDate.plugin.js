@@ -1,6 +1,6 @@
 /**
  * @name ChangerDate
- * @author Slowz
+ * @author Kazu
  * @description Modifie l'affichage de la date d'adhésion des membres dans Discord
  * @version 1.0.0
  * @authorId 1418985349853610068
