@@ -1,0 +1,9 @@
+{
+  "dates": {},
+  "lastUpdate": "2025-10-16T00:00:00Z",
+  "info": {
+    "description": "Base de données partagée des dates personnalisées pour le plugin ChangerDate",
+    "version": "1.0.0",
+    "repository": "https://github.com/kuzuuuuu/ChangeDateAccount"
+  }
+}

@@ -129,8 +129,8 @@ module.exports = (() => {
                     // Cache des dates partagées
                     this.sharedDates = {};
                     this.lastSync = 0;
-                    // URL du Gist par défaut (vous devrez créer ce Gist)
-                    this.defaultGistId = "votre_gist_id_ici";
+                    // URL du Gist par défaut pour la synchronisation des dates
+                    this.defaultGistId = "e23ce8cdaa2908070325cee86fe62dab";
                 }
 
                 onStart() {
